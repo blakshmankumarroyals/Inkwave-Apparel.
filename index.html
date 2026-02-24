@@ -1,0 +1,592 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Inkwave Apparel | Custom T-Shirts & More</title>
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=Inter:wght@400;500;600&display=swap"
+        rel="stylesheet">
+    <!-- Main CSS -->
+    <link rel="stylesheet" href="css/index.css">
+</head>
+
+<body>
+    <header class="header" id="header">
+        <div class="container header-container">
+            <a href="#" class="logo">
+                <span class="logo-text">Inkwave Apparel<span class="logo-dot">.</span></span>
+            </a>
+
+            <nav class="nav-links">
+                <a href="#" class="active">Home</a>
+                <a href="#categories">Categories</a>
+                <a href="#">Bulk Orders</a>
+                <a href="#track-order">Track Order</a>
+            </nav>
+
+            <div class="header-actions">
+                <button class="icon-btn" aria-label="Search">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+                        stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <circle cx="11" cy="11" r="8"></circle>
+                        <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+                    </svg>
+                </button>
+                <button class="icon-btn" aria-label="Account">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+                        stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path>
+                        <circle cx="12" cy="7" r="4"></circle>
+                    </svg>
+                </button>
+                <button class="icon-btn cart-btn" aria-label="Cart">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+                        stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <circle cx="9" cy="21" r="1"></circle>
+                        <circle cx="20" cy="21" r="1"></circle>
+                        <path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"></path>
+                    </svg>
+                    <span class="cart-badge">0</span>
+                </button>
+            </div>
+
+            <button class="mobile-menu-btn icon-btn" id="mobileMenuBtn">
+                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+                    stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <line x1="3" y1="12" x2="21" y2="12"></line>
+                    <line x1="3" y1="6" x2="21" y2="6"></line>
+                    <line x1="3" y1="18" x2="21" y2="18"></line>
+                </svg>
+            </button>
+        </div>
+    </header>
+
+    <main id="app-root">
+        <!-- Hero Section -->
+        <section class="hero">
+            <div class="container hero-container">
+                <div class="hero-content">
+                    <h1 class="hero-title">Wear Your <span class="text-gradient">Imagination.</span></h1>
+                    <p class="hero-subtitle">Premium custom printing on T-shirts, Mugs, Mobile Cases, and more. Design
+                        it yourself in minutes.</p>
+                    <div class="hero-cta-group">
+                        <a href="#customizer" class="btn btn-primary btn-lg">Start Customizing</a>
+                        <a href="#trending" class="btn btn-outline btn-lg">Explore Catalog</a>
+                    </div>
+
+                    <div class="trust-indicators">
+                        <div class="trust-item">
+                            <span class="trust-icon">✓</span> Premium Quality
+                        </div>
+                        <div class="trust-item">
+                            <span class="trust-icon">✓</span> Fast Delivery
+                        </div>
+                        <div class="trust-item">
+                            <span class="trust-icon">✓</span> Secure Payment
+                        </div>
+                    </div>
+                </div>
+
+                <div class="hero-visual">
+                    <div class="hero-blob"></div>
+                    <!-- We'll generate a highly aesthetic hero image using generate_image tool -->
+                    <img src="img/hero-mockup.webp" alt="Custom T-Shirt Design Tool" class="hero-image" id="heroImage"
+                        onerror="this.src='data:image/svg+xml;utf8,<svg xmlns=\'http://www.w3.org/2000/svg\' width=\'500\' height=\'600\'><rect width=\'500\' height=\'600\' fill=\'%23f3f4f6\'/><text x=\'50%\' y=\'50%\' font-family=\'sans-serif\' font-size=\'20\' fill=\'%239ca3af\' text-anchor=\'middle\'>Hero Image Placeholder</text></svg>'">
+
+                    <div class="floating-badge badge-1">
+                        <span class="badge-icon">🎨</span>
+                        <div class="badge-text">
+                            <strong>Unlimited</strong>
+                            <span>Colors</span>
+                        </div>
+                    </div>
+
+                    <div class="floating-badge badge-2">
+                        <span class="badge-icon">✨</span>
+                        <div class="badge-text">
+                            <strong>HD Print</strong>
+                            <span>Quality</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Featured Products Section (Home) -->
+        <section class="featured-section" id="featured">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title">Featured Products</h2>
+                    <p class="section-subtitle">Our most popular pre-designed and customizable items.</p>
+                </div>
+
+                <div class="products-grid">
+                    <!-- Product 1 -->
+                    <div class="product-card">
+                        <div class="product-image">
+                            <img src="img/product-1.webp" alt="Graphic T-Shirt"
+                                onerror="this.src='data:image/svg+xml;utf8,<svg xmlns=\'http://www.w3.org/2000/svg\' width=\'300\' height=\'300\'><rect width=\'300\' height=\'300\' fill=\'%23e2e8f0\'/><text x=\'50%\' y=\'50%\' font-family=\'sans-serif\' font-size=\'16\' fill=\'%2364748b\' text-anchor=\'middle\'>T-Shirt</text></svg>'">
+                            <div class="product-badge">Best Seller</div>
+                            <button class="product-wishlist icon-btn">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24"
+                                    fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                    stroke-linejoin="round">
+                                    <path
+                                        d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z">
+                                    </path>
+                                </svg>
+                            </button>
+                        </div>
+                        <div class="product-details">
+                            <div class="product-category">Apparel</div>
+                            <h3 class="product-title">Premium Graphic T-Shirt</h3>
+                            <div class="product-rating">
+                                <span>★★★★★</span> (124)
+                            </div>
+                            <div class="product-price-row">
+                                <span class="price">₹ 499</span>
+                                <span class="price-old">₹ 799</span>
+                            </div>
+                            <button class="btn btn-primary btn-sm" style="width: 100%; margin-top: var(--space-3);"
+                                onclick="window.location.hash='#customizer'">Customize</button>
+                        </div>
+                    </div>
+
+                    <!-- Product 2 -->
+                    <div class="product-card">
+                        <div class="product-image">
+                            <img src="img/product-2.webp" alt="Abstract Coffee Mug"
+                                onerror="this.src='data:image/svg+xml;utf8,<svg xmlns=\'http://www.w3.org/2000/svg\' width=\'300\' height=\'300\'><rect width=\'300\' height=\'300\' fill=\'%23e2e8f0\'/><text x=\'50%\' y=\'50%\' font-family=\'sans-serif\' font-size=\'16\' fill=\'%2364748b\' text-anchor=\'middle\'>Mug</text></svg>'">
+                            <div class="product-badge" style="background-color: var(--color-warning);">Trending</div>
+                            <button class="product-wishlist icon-btn">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24"
+                                    fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                    stroke-linejoin="round">
+                                    <path
+                                        d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z">
+                                    </path>
+                                </svg>
+                            </button>
+                        </div>
+                        <div class="product-details">
+                            <div class="product-category">Home & Living</div>
+                            <h3 class="product-title">Abstract Art Ceramic Mug</h3>
+                            <div class="product-rating">
+                                <span>★★★★☆</span> (86)
+                            </div>
+                            <div class="product-price-row">
+                                <span class="price">₹ 299</span>
+                                <span class="price-old">₹ 499</span>
+                            </div>
+                            <button class="btn btn-primary btn-sm" style="width: 100%; margin-top: var(--space-3);"
+                                onclick="window.location.hash='#customizer'">Customize</button>
+                        </div>
+                    </div>
+
+                    <!-- Product 3 -->
+                    <div class="product-card">
+                        <div class="product-image">
+                            <img src="img/cat-case.webp" alt="Custom Phone Case"
+                                onerror="this.src='data:image/svg+xml;utf8,<svg xmlns=\'http://www.w3.org/2000/svg\' width=\'300\' height=\'300\'><rect width=\'300\' height=\'300\' fill=\'%23e2e8f0\'/><text x=\'50%\' y=\'50%\' font-family=\'sans-serif\' font-size=\'16\' fill=\'%2364748b\' text-anchor=\'middle\'>Case</text></svg>'">
+                            <button class="product-wishlist icon-btn">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24"
+                                    fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                    stroke-linejoin="round">
+                                    <path
+                                        d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z">
+                                    </path>
+                                </svg>
+                            </button>
+                        </div>
+                        <div class="product-details">
+                            <div class="product-category">Accessories</div>
+                            <h3 class="product-title">Slim Fit Mobile Case</h3>
+                            <div class="product-rating">
+                                <span>★★★★★</span> (210)
+                            </div>
+                            <div class="product-price-row">
+                                <span class="price">₹ 349</span>
+                                <span class="price-old">₹ 599</span>
+                            </div>
+                            <button class="btn btn-primary btn-sm" style="width: 100%; margin-top: var(--space-3);"
+                                onclick="window.location.hash='#customizer'">Customize</button>
+                        </div>
+                    </div>
+
+                    <!-- Product 4 -->
+                    <div class="product-card">
+                        <div class="product-image">
+                            <img src="img/cat-hoodie.webp" alt="Classic Hoodie"
+                                onerror="this.src='data:image/svg+xml;utf8,<svg xmlns=\'http://www.w3.org/2000/svg\' width=\'300\' height=\'300\'><rect width=\'300\' height=\'300\' fill=\'%23e2e8f0\'/><text x=\'50%\' y=\'50%\' font-family=\'sans-serif\' font-size=\'16\' fill=\'%2364748b\' text-anchor=\'middle\'>Hoodie</text></svg>'">
+                            <div class="product-badge" style="background-color: var(--color-success);">New</div>
+                            <button class="product-wishlist icon-btn">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24"
+                                    fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                    stroke-linejoin="round">
+                                    <path
+                                        d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z">
+                                    </path>
+                                </svg>
+                            </button>
+                        </div>
+                        <div class="product-details">
+                            <div class="product-category">Apparel</div>
+                            <h3 class="product-title">Classic Winter Hoodie</h3>
+                            <div class="product-rating">
+                                <span>★★★★☆</span> (45)
+                            </div>
+                            <div class="product-price-row">
+                                <span class="price">₹ 999</span>
+                                <span class="price-old">₹ 1499</span>
+                            </div>
+                            <button class="btn btn-primary btn-sm" style="width: 100%; margin-top: var(--space-3);"
+                                onclick="window.location.hash='#customizer'">Customize</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Categories Preview Section -->
+        <section class="trending-section" id="trending">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title">Shop by Category</h2>
+                </div>
+
+                <div class="categories-grid" style="grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));">
+                    <!-- Apparel -->
+                    <div class="category-card" onclick="window.location.hash='#customizer'">
+                        <div class="category-image-wrap">
+                            <img src="img/cat-tshirt.webp" alt="T-Shirts"
+                                onerror="this.src='data:image/svg+xml;utf8,<svg xmlns=\'http://www.w3.org/2000/svg\' width=\'300\' height=\'300\'><rect width=\'300\' height=\'300\' fill=\'%23e2e8f0\'/><text x=\'50%\' y=\'50%\' font-family=\'sans-serif\' font-size=\'16\' fill=\'%2364748b\' text-anchor=\'middle\'>T-Shirt</text></svg>'">
+                            <div class="category-overlay"></div>
+                        </div>
+                        <div class="category-info">
+                            <h3>T-Shirts</h3>
+                            <button class="btn btn-sm btn-white">Customize</button>
+                        </div>
+                    </div>
+
+                    <div class="category-card" onclick="window.location.hash='#customizer'">
+                        <div class="category-image-wrap">
+                            <img src="img/cat-hoodie.webp" alt="Hoodies"
+                                onerror="this.src='data:image/svg+xml;utf8,<svg xmlns=\'http://www.w3.org/2000/svg\' width=\'300\' height=\'300\'><rect width=\'300\' height=\'300\' fill=\'%23e2e8f0\'/><text x=\'50%\' y=\'50%\' font-family=\'sans-serif\' font-size=\'16\' fill=\'%2364748b\' text-anchor=\'middle\'>Hoodie</text></svg>'">
+                            <div class="category-overlay"></div>
+                        </div>
+                        <div class="category-info">
+                            <h3>Hoodies & Sweatshirts</h3>
+                            <button class="btn btn-sm btn-white">Customize</button>
+                        </div>
+                    </div>
+
+                    <!-- Accessories / Tech -->
+                    <div class="category-card" onclick="window.location.hash='#customizer'">
+                        <div class="category-image-wrap">
+                            <img src="img/cat-case.webp" alt="Mobile Cases"
+                                onerror="this.src='data:image/svg+xml;utf8,<svg xmlns=\'http://www.w3.org/2000/svg\' width=\'300\' height=\'300\'><rect width=\'300\' height=\'300\' fill=\'%23e2e8f0\'/><text x=\'50%\' y=\'50%\' font-family=\'sans-serif\' font-size=\'16\' fill=\'%2364748b\' text-anchor=\'middle\'>Mobile Case</text></svg>'">
+                            <div class="category-overlay"></div>
+                        </div>
+                        <div class="category-info">
+                            <h3>Mobile Cases</h3>
+                            <button class="btn btn-sm btn-white">Customize</button>
+                        </div>
+                    </div>
+
+                    <!-- Home & Living -->
+                    <div class="category-card" onclick="window.location.hash='#customizer'">
+                        <div class="category-image-wrap">
+                            <img src="img/cat-mug.webp" alt="Mugs"
+                                onerror="this.src='data:image/svg+xml;utf8,<svg xmlns=\'http://www.w3.org/2000/svg\' width=\'300\' height=\'300\'><rect width=\'300\' height=\'300\' fill=\'%23e2e8f0\'/><text x=\'50%\' y=\'50%\' font-family=\'sans-serif\' font-size=\'16\' fill=\'%2364748b\' text-anchor=\'middle\'>Mug</text></svg>'">
+                            <div class="category-overlay"></div>
+                        </div>
+                        <div class="category-info">
+                            <h3>Coffee Mugs</h3>
+                            <button class="btn btn-sm btn-white">Customize</button>
+                        </div>
+                    </div>
+
+                    <div class="category-card" onclick="window.location.hash='#customizer'">
+                        <div class="category-image-wrap">
+                            <img src="img/cat-bottle.webp" alt="Sippers"
+                                onerror="this.src='data:image/svg+xml;utf8,<svg xmlns=\'http://www.w3.org/2000/svg\' width=\'300\' height=\'300\'><rect width=\'300\' height=\'300\' fill=\'%23e2e8f0\'/><text x=\'50%\' y=\'50%\' font-family=\'sans-serif\' font-size=\'16\' fill=\'%2364748b\' text-anchor=\'middle\'>Sipper Bottle</text></svg>'">
+                            <div class="category-overlay"></div>
+                        </div>
+                        <div class="category-info">
+                            <h3>Sipper Bottles</h3>
+                            <button class="btn btn-sm btn-white">Customize</button>
+                        </div>
+                    </div>
+
+                    <!-- Stationery -->
+                    <div class="category-card" onclick="window.location.hash='#customizer'">
+                        <div class="category-image-wrap">
+                            <img src="img/cat-mousepad.webp" alt="Mousepads"
+                                onerror="this.src='data:image/svg+xml;utf8,<svg xmlns=\'http://www.w3.org/2000/svg\' width=\'300\' height=\'300\'><rect width=\'300\' height=\'300\' fill=\'%23e2e8f0\'/><text x=\'50%\' y=\'50%\' font-family=\'sans-serif\' font-size=\'16\' fill=\'%2364748b\' text-anchor=\'middle\'>Mousepad</text></svg>'">
+                            <div class="category-overlay"></div>
+                        </div>
+                        <div class="category-info">
+                            <h3>Mousepads</h3>
+                            <button class="btn btn-sm btn-white">Customize</button>
+                        </div>
+                    </div>
+
+                    <div class="category-card" onclick="window.location.hash='#customizer'">
+                        <div class="category-image-wrap">
+                            <img src="img/cat-diary.webp" alt="Diaries"
+                                onerror="this.src='data:image/svg+xml;utf8,<svg xmlns=\'http://www.w3.org/2000/svg\' width=\'300\' height=\'300\'><rect width=\'300\' height=\'300\' fill=\'%23e2e8f0\'/><text x=\'50%\' y=\'50%\' font-family=\'sans-serif\' font-size=\'16\' fill=\'%2364748b\' text-anchor=\'middle\'>Diary/Notebook</text></svg>'">
+                            <div class="category-overlay"></div>
+                        </div>
+                        <div class="category-info">
+                            <h3>Diaries & Notebooks</h3>
+                            <button class="btn btn-sm btn-white">Customize</button>
+                        </div>
+                    </div>
+
+                    <div class="category-card" onclick="window.location.hash='#customizer'">
+                        <div class="category-image-wrap">
+                            <img src="img/cat-keychain.webp" alt="Keychains"
+                                onerror="this.src='data:image/svg+xml;utf8,<svg xmlns=\'http://www.w3.org/2000/svg\' width=\'300\' height=\'300\'><rect width=\'300\' height=\'300\' fill=\'%23e2e8f0\'/><text x=\'50%\' y=\'50%\' font-family=\'sans-serif\' font-size=\'16\' fill=\'%2364748b\' text-anchor=\'middle\'>Keychain</text></svg>'">
+                            <div class="category-overlay"></div>
+                        </div>
+                        <div class="category-info">
+                            <h3>Keychains</h3>
+                            <button class="btn btn-sm btn-white">Customize</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Customizer Section App Mount -->
+        <section id="customizer-mount" class="customizer-section" style="display: none;">
+            <!-- Customizer UI is built dynamically by JS -->
+        </section>
+
+        <!-- Categories Page Mount -->
+        <section id="categories-mount" class="categories-section" style="display: none;">
+            <div class="container" style="padding-top: var(--space-8); padding-bottom: var(--space-12);">
+                <div class="category-header-row">
+                    <h1 class="category-title">Customized T shirts <span class="product-count">99 Products</span></h1>
+                    <div class="category-sort">
+                        <select class="sort-select">
+                            <option>Sort by : Popularity</option>
+                            <option>Price : Low to High</option>
+                            <option>Price : High to Low</option>
+                        </select>
+                    </div>
+                </div>
+
+                <!-- Bulk Order Banner -->
+                <div class="bulk-order-banner">
+                    <div class="banner-content">
+                        <h2>Enquire about <strong>Bulk Orders</strong> at</h2>
+                        <div class="banner-email">business@inkwave.com</div>
+                        <div class="banner-footer">
+                            <span>*Min. 30 units order</span> <span class="divider">|</span> <span>Grab exciting deals &
+                                offers</span>
+                        </div>
+                    </div>
+                    <!-- Right side image graphic -->
+                    <div class="banner-graphics">
+                        <img src="img/cat-hoodie.webp" alt="Bulk T-Shirts">
+                    </div>
+                </div>
+
+                <!-- Product Grid -->
+                <div class="cat-products-grid">
+
+
+                    <!-- Category Product 2 -->
+                    <div class="cat-product-card">
+                        <a href="#customizer">
+                            <div class="cat-image-wrapper">
+                                <img src="img/cat-tshirt-2.webp" alt="Regular Fit T-shirt">
+                                <div class="design-overlay-box"
+                                    onclick="window.location.hash='#customizer?product=tshirt'">
+                                    <span class="bracket top-left"></span>
+                                    <span class="bracket top-right"></span>
+                                    <span class="bracket bottom-left"></span>
+                                    <span class="bracket bottom-right"></span>
+                                    <div class="overlay-text">
+                                        YOUR<br><strong>DESIGN</strong><br>HERE
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="cat-info">
+                        </a>
+                        <div class="cat-brand">Inkwave®</div>
+                        <a href="#customizer">
+                            <h3 class="cat-name">Men's White Customizable T-shirt</h3>
+                        </a>
+                        <div class="cat-price">
+                            <strong>₹349</strong> <del>₹499</del> <span class="discount">66% OFF</span>
+                        </div>
+                    </div>
+                </div>
+
+
+        </section>
+
+        <!-- Track Order Section -->
+        <section id="track-order-mount" class="track-order-section" style="display: none;">
+            <div class="container">
+                <div class="track-order-wrapper">
+                    <div class="track-header">
+                        <h2>Track Your Order</h2>
+                        <p>Enter your Order ID and Email to check the current status of your shipment.</p>
+                    </div>
+
+                    <div class="track-form-container">
+                        <form id="track-order-form" class="track-form">
+                            <div class="form-group">
+                                <label for="order-id">Order ID</label>
+                                <input type="text" id="order-id" class="tool-input" placeholder="e.g. ORD-12345678"
+                                    required>
+                            </div>
+                            <div class="form-group">
+                                <label for="order-email">Email Address</label>
+                                <input type="email" id="order-email" class="tool-input"
+                                    placeholder="e.g. name@example.com" required>
+                            </div>
+                            <button type="submit" class="btn btn-primary" style="width: 100%;">Track Status</button>
+                        </form>
+                    </div>
+
+                    <!-- Mock Result Area -->
+                    <div id="track-result" class="track-result" style="display: none;">
+                        <div class="order-summary-card">
+                            <div class="order-id-display">Order <strong id="display-order-id">#ORD-12345678</strong>
+                            </div>
+                            <div class="order-date">Placed on: <span id="display-date">Oct 24, 2026</span></div>
+                        </div>
+
+                        <div class="tracking-timeline">
+                            <div class="timeline-item completed">
+                                <div class="timeline-icon"><svg xmlns="http://www.w3.org/2000/svg" width="20"
+                                        height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                        stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                        <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"></path>
+                                        <polyline points="22 4 12 14.01 9 11.01"></polyline>
+                                    </svg></div>
+                                <div class="timeline-content">
+                                    <h4>Order Placed</h4>
+                                    <p>We have received your order.</p>
+                                    <span class="timeline-time">Oct 24, 10:30 AM</span>
+                                </div>
+                            </div>
+
+                            <div class="timeline-item completed">
+                                <div class="timeline-icon"><svg xmlns="http://www.w3.org/2000/svg" width="20"
+                                        height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                        stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                        <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"></path>
+                                        <polyline points="22 4 12 14.01 9 11.01"></polyline>
+                                    </svg></div>
+                                <div class="timeline-content">
+                                    <h4>Printing & Processing</h4>
+                                    <p>Your custom design is being printed.</p>
+                                    <span class="timeline-time">Oct 25, 09:15 AM</span>
+                                </div>
+                            </div>
+
+                            <div class="timeline-item active">
+                                <div class="timeline-icon"><svg xmlns="http://www.w3.org/2000/svg" width="20"
+                                        height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                        stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                        <rect x="1" y="3" width="15" height="13"></rect>
+                                        <polygon points="16 8 20 8 23 11 23 16 16 16 16 8"></polygon>
+                                        <circle cx="5.5" cy="18.5" r="2.5"></circle>
+                                        <circle cx="18.5" cy="18.5" r="2.5"></circle>
+                                    </svg></div>
+                                <div class="timeline-content">
+                                    <h4>Shipped</h4>
+                                    <p>Your order is on the way via Delivery Partner (AWB: 9876543210).</p>
+                                    <span class="timeline-time">Oct 26, 02:45 PM</span>
+                                </div>
+                            </div>
+
+                            <div class="timeline-item">
+                                <div class="timeline-icon"><svg xmlns="http://www.w3.org/2000/svg" width="20"
+                                        height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                        stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                        <path d="M19 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11l5 5v11a2 2 0 0 1-2 2z">
+                                        </path>
+                                        <polyline points="17 21 17 13 7 13 7 21"></polyline>
+                                        <polyline points="7 3 7 8 15 8"></polyline>
+                                    </svg></div>
+                                <div class="timeline-content">
+                                    <h4>Delivered</h4>
+                                    <p>Expected delivery by Oct 28.</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="track-support">
+                            <p>Having issues with your order? <a href="#"
+                                    style="color: var(--color-primary); font-weight: 500;">Contact Support</a></p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <a href="#" class="logo footer-logo">
+                        <span class="logo-text">Inkwave Apparel<span class="logo-dot">.</span></span>
+                    </a>
+                    <p class="footer-desc">Empowering your creativity with high-quality custom printing. Design once,
+                        print forever.</p>
+                </div>
+                <div class="footer-links-group">
+                    <h4>Products</h4>
+                    <ul>
+                        <li><a href="#">T-Shirts</a></li>
+                        <li><a href="#">Mugs</a></li>
+                        <li><a href="#">Mobile Cases</a></li>
+                        <li><a href="#">Hoodies</a></li>
+                    </ul>
+                </div>
+                <div class="footer-links-group">
+                    <h4>Support</h4>
+                    <ul>
+                        <li><a href="#">Contact Us</a></li>
+                        <li><a href="#">FAQs</a></li>
+                        <li><a href="#">Shipping Policy</a></li>
+                        <li><a href="#">Returns</a></li>
+                    </ul>
+                </div>
+                <div class="footer-links-group">
+                    <h4>Company</h4>
+                    <ul>
+                        <li><a href="#">About Us</a></li>
+                        <li><a href="#">Bulk Orders</a></li>
+                        <li><a href="#">Privacy Policy</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Inkwave Apparel. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Fabric.js library for Canvas Manipulation -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/fabric.js/5.3.1/fabric.min.js"></script>
+
+    <!-- App Scripts -->
+    <script src="js/app.js"></script>
+    <script src="js/customizer.js"></script>
+</body>
+
+</html>
