@@ -184,7 +184,7 @@
                                 <span class="price-old">₹ 499</span>
                             </div>
                             <button class="btn btn-primary btn-sm" style="width: 100%; margin-top: var(--space-3);"
-                                onclick="window.location.hash='#customizer'">Customize</button>
+                                onclick="window.location.hash='#mugcustomizer'">Customize</button>
                         </div>
                     </div>
 
@@ -368,6 +368,9 @@
             <!-- Customizer UI is built dynamically by JS -->
         </section>
 
+        <!-- Mug Customizer App Mount -->
+        <section id="mugcustomizer-mount" class="customizer-section" style="display: none;"></section>
+
         <!-- Categories Page Mount -->
         <section id="categories-mount" class="categories-section" style="display: none;">
             <div class="container" style="padding-top: var(--space-8); padding-bottom: var(--space-12);">
@@ -534,6 +537,378 @@
                     </div>
                 </div>
             </div>
+            </div>
+        </section>
+
+        <!-- ======================= -->
+        <!--  DYNAMIC FOOTER PAGES   -->
+        <!-- ======================= -->
+
+        <!-- Products -->
+        <section id="tshirts-page" class="page-section" style="display: none;">
+            <div class="container" style="padding: 4rem 1rem;">
+                <h2 style="font-size: 2.5rem; margin-bottom: 2rem; color: #111;">T-Shirts Collection</h2>
+                <p style="color: #666; margin-bottom: 2rem;">Explore our premium range of customizable t-shirts. Browse
+                    through various styles, fits, and colors to find your perfect match.</p>
+                <div class="cat-products-grid" id="tshirts-grid-mount">
+                    <!-- T-Shirt 1 -->
+                    <div class="cat-product-card">
+                        <a href="#customizer?product=tshirt">
+                            <div class="cat-image-wrapper">
+                                <img src="img/cat-tshirt-2.webp" alt="Classic Crew Neck">
+                            </div>
+                            <div class="cat-info">
+                        </a>
+                        <div class="cat-brand">Inkwave®</div>
+                        <a href="#customizer?product=tshirt">
+                            <h3 class="cat-name">Classic Crew Neck T-Shirt</h3>
+                        </a>
+                        <div class="cat-price">
+                            <strong>₹399</strong> <del>₹599</del> <span class="discount">33% OFF</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- T-Shirt 2 -->
+                <div class="cat-product-card">
+                    <a href="#customizer?product=tshirt">
+                        <div class="cat-image-wrapper">
+                            <img src="img/cat-tshirt-2.webp" alt="Premium Supima Cotton">
+                        </div>
+                        <div class="cat-info">
+                    </a>
+                    <div class="cat-brand">Premium</div>
+                    <a href="#customizer?product=tshirt">
+                        <h3 class="cat-name">Supima Cotton T-Shirt</h3>
+                    </a>
+                    <div class="cat-price">
+                        <strong>₹599</strong> <del>₹899</del> <span class="discount">33% OFF</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- T-Shirt 3 -->
+            <div class="cat-product-card">
+                <a href="#customizer?product=tshirt">
+                    <div class="cat-image-wrapper">
+                        <img src="img/cat-tshirt-2.webp" alt="V-Neck T-Shirt">
+                    </div>
+                    <div class="cat-info">
+                </a>
+                <div class="cat-brand">Inkwave®</div>
+                <a href="#customizer?product=tshirt">
+                    <h3 class="cat-name">Men's V-Neck Custom T-Shirt</h3>
+                </a>
+                <div class="cat-price">
+                    <strong>₹449</strong> <del>₹649</del> <span class="discount">30% OFF</span>
+                </div>
+            </div>
+            </div>
+            </div>
+        </section>
+
+        <section id="mugs-page" class="page-section" style="display: none;">
+            <div class="container" style="padding: 4rem 1rem;">
+                <h2 style="font-size: 2.5rem; margin-bottom: 2rem; color: #111;">Custom Mugs</h2>
+                <p style="color: #666; margin-bottom: 2rem;">Start your day right with a mug designed by you. Perfect
+                    for gifts, corporate events, or your personal collection.</p>
+                <div class="cat-products-grid" id="mugs-grid-mount">
+                    <!-- Mug 1 -->
+                    <div class="cat-product-card">
+                        <a href="#mugcustomizer" style="text-decoration: none; color: inherit;">
+                            <div class="cat-image-wrapper"
+                                style="background:#f1f5f9; display:flex; align-items:center; justify-content:center; height:300px;">
+                                <span style="color:#94a3b8;">Mug Image</span>
+                            </div>
+                            <div class="cat-info">
+                                <div class="cat-brand">Classic</div>
+                                <h3 class="cat-name">11oz Ceramic White Mug</h3>
+                                <div class="cat-price">
+                                    <strong>₹199</strong> <del>₹299</del> <span class="discount">33% OFF</span>
+                                </div>
+                            </div>
+                        </a>
+                    </div>
+                    <!-- Mug 2 -->
+                    <div class="cat-product-card">
+                        <a href="#mugcustomizer" style="text-decoration: none; color: inherit;">
+                            <div class="cat-image-wrapper"
+                                style="background:#f1f5f9; display:flex; align-items:center; justify-content:center; height:300px;">
+                                <span style="color:#94a3b8;">Mug Image</span>
+                            </div>
+                            <div class="cat-info">
+                                <div class="cat-brand">Magic</div>
+                                <h3 class="cat-name">Color Changing Magic Mug</h3>
+                                <div class="cat-price">
+                                    <strong>₹299</strong> <del>₹499</del> <span class="discount">40% OFF</span>
+                                </div>
+                            </div>
+                        </a>
+                    </div>
+                    <!-- Mug 3 -->
+                    <div class="cat-product-card">
+                        <a href="#mugcustomizer" style="text-decoration: none; color: inherit;">
+                            <div class="cat-image-wrapper"
+                                style="background:#f1f5f9; display:flex; align-items:center; justify-content:center; height:300px;">
+                                <span style="color:#94a3b8;">Mug Image</span>
+                            </div>
+                            <div class="cat-info">
+                                <div class="cat-brand">Travel</div>
+                                <h3 class="cat-name">Stainless Steel Travel Mug</h3>
+                                <div class="cat-price">
+                                    <strong>₹499</strong> <del>₹799</del> <span class="discount">37% OFF</span>
+                                </div>
+                            </div>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="mobile-cases-page" class="page-section" style="display: none;">
+            <div class="container" style="padding: 4rem 1rem;">
+                <h2 style="font-size: 2.5rem; margin-bottom: 2rem; color: #111;">Mobile Cases</h2>
+                <p style="color: #666; margin-bottom: 2rem;">Protect your phone in style. Our durable, high-quality
+                    cases are a blank canvas for your creativity.</p>
+                <div class="cat-products-grid" id="cases-grid-mount">
+                    <!-- Case 1 -->
+                    <div class="cat-product-card">
+                        <div class="cat-image-wrapper"
+                            style="background:#f1f5f9; display:flex; align-items:center; justify-content:center; height:300px;">
+                            <span style="color:#94a3b8;">Case Image</span>
+                        </div>
+                        <div class="cat-info">
+                            <div class="cat-brand">Tough</div>
+                            <h3 class="cat-name">iPhone 15 Pro Max Hard Case</h3>
+                            <div class="cat-price">
+                                <strong>₹349</strong> <del>₹599</del> <span class="discount">41% OFF</span>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Case 2 -->
+                    <div class="cat-product-card">
+                        <div class="cat-image-wrapper"
+                            style="background:#f1f5f9; display:flex; align-items:center; justify-content:center; height:300px;">
+                            <span style="color:#94a3b8;">Case Image</span>
+                        </div>
+                        <div class="cat-info">
+                            <div class="cat-brand">Slim</div>
+                            <h3 class="cat-name">Samsung S24 Ultra Silicone Case</h3>
+                            <div class="cat-price">
+                                <strong>₹299</strong> <del>₹499</del> <span class="discount">40% OFF</span>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Case 3 -->
+                    <div class="cat-product-card">
+                        <div class="cat-image-wrapper"
+                            style="background:#f1f5f9; display:flex; align-items:center; justify-content:center; height:300px;">
+                            <span style="color:#94a3b8;">Case Image</span>
+                        </div>
+                        <div class="cat-info">
+                            <div class="cat-brand">Clear</div>
+                            <h3 class="cat-name">OnePlus 12 Transparent Case</h3>
+                            <div class="cat-price">
+                                <strong>₹249</strong> <del>₹399</del> <span class="discount">37% OFF</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="hoodies-page" class="page-section" style="display: none;">
+            <div class="container" style="padding: 4rem 1rem;">
+                <h2 style="font-size: 2.5rem; margin-bottom: 2rem; color: #111;">Hoodies & Sweatshirts</h2>
+                <p style="color: #666; margin-bottom: 2rem;">Stay warm and stylish. Customize premium hoodies with your
+                    designs, logos, or text.</p>
+                <div class="cat-products-grid" id="hoodies-grid-mount">
+                    <!-- Hoodie 1 -->
+                    <div class="cat-product-card">
+                        <div class="cat-image-wrapper">
+                            <img src="img/cat-hoodie.webp" alt="Classic Pull-over Hoodie">
+                        </div>
+                        <div class="cat-info">
+                            <div class="cat-brand">Inkwave®</div>
+                            <h3 class="cat-name">Classic Pull-over Hoodie</h3>
+                            <div class="cat-price">
+                                <strong>₹899</strong> <del>₹1299</del> <span class="discount">30% OFF</span>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Hoodie 2 -->
+                    <div class="cat-product-card">
+                        <div class="cat-image-wrapper"
+                            style="background:#f1f5f9; display:flex; align-items:center; justify-content:center; height:300px;">
+                            <span style="color:#94a3b8;">Hoodie Image</span>
+                        </div>
+                        <div class="cat-info">
+                            <div class="cat-brand">Premium</div>
+                            <h3 class="cat-name">Zip-up Fleece Hoodie</h3>
+                            <div class="cat-price">
+                                <strong>₹999</strong> <del>₹1499</del> <span class="discount">33% OFF</span>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Hoodie 3 -->
+                    <div class="cat-product-card">
+                        <div class="cat-image-wrapper"
+                            style="background:#f1f5f9; display:flex; align-items:center; justify-content:center; height:300px;">
+                            <span style="color:#94a3b8;">Sweatshirt Image</span>
+                        </div>
+                        <div class="cat-info">
+                            <div class="cat-brand">Inkwave®</div>
+                            <h3 class="cat-name">Crewneck Graphic Sweatshirt</h3>
+                            <div class="cat-price">
+                                <strong>₹799</strong> <del>₹1099</del> <span class="discount">27% OFF</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Support -->
+        <section id="contact-us-page" class="page-section" style="display: none;">
+            <div class="container" style="padding: 4rem 1rem; max-width: 800px; margin: 0 auto;">
+                <h2 style="font-size: 2.5rem; margin-bottom: 2rem; color: #111;">Contact Us</h2>
+                <div style="background: white; padding: 2rem; border-radius: 8px; border: 1px solid #eee;">
+                    <p style="margin-bottom: 1rem; color: #444; line-height: 1.6;">We'd love to hear from you! Whether
+                        you have a question about our products, pricing, or need help with a custom design, our team is
+                        ready to answer all your questions.</p>
+                    <ul style="list-style: none; padding: 0; margin-bottom: 2rem; color: #444; line-height: 2;">
+                        <li><strong>Email:</strong> support@inkwave.com</li>
+                        <li><strong>Phone:</strong> +91 98765 43210</li>
+                        <li><strong>Hours:</strong> Mon-Fri, 9:00 AM - 6:00 PM</li>
+                    </ul>
+                    <form style="display: flex; flex-direction: column; gap: 1rem;">
+                        <input type="text" placeholder="Your Name" class="tool-input" required>
+                        <input type="email" placeholder="Your Email" class="tool-input" required>
+                        <textarea placeholder="How can we help you?" class="tool-input" rows="5" required></textarea>
+                        <button type="submit" class="btn btn-primary" style="align-self: flex-start;">Send
+                            Message</button>
+                    </form>
+                </div>
+            </div>
+        </section>
+
+        <section id="faqs-page" class="page-section" style="display: none;">
+            <div class="container" style="padding: 4rem 1rem; max-width: 800px; margin: 0 auto;">
+                <h2 style="font-size: 2.5rem; margin-bottom: 2rem; color: #111;">Frequently Asked Questions</h2>
+                <div style="display: flex; flex-direction: column; gap: 1.5rem; color: #444; line-height: 1.6;">
+                    <div>
+                        <h4 style="color: #111; margin-bottom: 0.5rem;">How long does printing take?</h4>
+                        <p>Most standard orders are printed within 2-3 business days. Bulk orders may take longer
+                            depending on the quantity.</p>
+                    </div>
+                    <div>
+                        <h4 style="color: #111; margin-bottom: 0.5rem;">What format should my design files be?</h4>
+                        <p>We recommend uploading high-resolution PNG files with a transparent background for the best
+                            results.</p>
+                    </div>
+                    <div>
+                        <h4 style="color: #111; margin-bottom: 0.5rem;">Can I cancel my order?</h4>
+                        <p>Since all items are custom printed, orders can only be cancelled within the first 12 hours
+                            after placement.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="shipping-policy-page" class="page-section" style="display: none;">
+            <div class="container" style="padding: 4rem 1rem; max-width: 800px; margin: 0 auto;">
+                <h2 style="font-size: 2.5rem; margin-bottom: 2rem; color: #111;">Shipping Policy</h2>
+                <div style="color: #444; line-height: 1.8;">
+                    <p style="margin-bottom: 1rem;">We ship our customized products across the country using reliable
+                        courier partners. All orders are carefully packaged to ensure they reach you in perfect
+                        condition.</p>
+                    <h4 style="color: #111; margin: 1.5rem 0 0.5rem;">Domestic Shipping</h4>
+                    <p style="margin-bottom: 1rem;">Standard domestic shipping takes 3-5 business days after printing is
+                        completed. Expedited options are available at checkout.</p>
+                    <h4 style="color: #111; margin: 1.5rem 0 0.5rem;">International Shipping</h4>
+                    <p style="margin-bottom: 1rem;">We currently do not offer international shipping by default, but you
+                        can contact our support team for special bulk requests outside the country.</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="returns-page" class="page-section" style="display: none;">
+            <div class="container" style="padding: 4rem 1rem; max-width: 800px; margin: 0 auto;">
+                <h2 style="font-size: 2.5rem; margin-bottom: 2rem; color: #111;">Returns & Refunds</h2>
+                <div style="color: #444; line-height: 1.8;">
+                    <p style="margin-bottom: 1rem;">Due to the customized nature of our products, we do not accept
+                        returns or exchanges unless the item you purchased is defective, damaged during transit, or the
+                        printing does not match the final preview approved by you.</p>
+                    <p style="margin-bottom: 1rem;">If you receive a defective item, please contact us at
+                        support@inkwave.com with details of the product, your order ID, and clear photographs of the
+                        defect. Our team will review your request and process a replacement or refund accordingly.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Company -->
+        <section id="about-us-page" class="page-section" style="display: none;">
+            <div class="container" style="padding: 4rem 1rem; max-width: 800px; margin: 0 auto;">
+                <h2 style="font-size: 2.5rem; margin-bottom: 2rem; color: #111;">About Inkwave</h2>
+                <div style="color: #444; line-height: 1.8;">
+                    <p style="margin-bottom: 1rem;">Inkwave Apparel was founded with a simple mission: to empower
+                        individuals and businesses to express themselves through high-quality custom printing.</p>
+                    <p style="margin-bottom: 1rem;">We use state-of-the-art printing technology and premium raw
+                        materials to ensure every piece that leaves our facility meets the highest standards of
+                        durability and vibrancy.</p>
+                    <p style="margin-bottom: 1rem;">Whether you need a single custom mug for a friend or ten thousand
+                        t-shirts for a corporate event, our team is dedicated to bringing your vision to life.</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="bulk-orders-page" class="page-section" style="display: none;">
+            <div class="container" style="padding: 4rem 1rem; max-width: 800px; margin: 0 auto;">
+                <h2 style="font-size: 2.5rem; margin-bottom: 2rem; color: #111;">Bulk Orders & Corporate</h2>
+                <div style="color: #444; line-height: 1.8;">
+                    <p style="margin-bottom: 1rem;">We specialize in fulfilling large-scale custom merchandise orders
+                        for startups, established companies, NGOs, and events. Enjoy significantly discounted pricing
+                        for tier-based quantities.</p>
+                    <div
+                        style="background: #f8f9fa; padding: 2rem; border-radius: 8px; border: 1px solid #eee; margin: 2rem 0;">
+                        <h4 style="color: #111; margin-bottom: 1rem;">Request a Bulk Quote</h4>
+                        <form style="display: flex; flex-direction: column; gap: 1rem;">
+                            <input type="text" placeholder="Company Name" class="tool-input" required>
+                            <input type="email" placeholder="Work Email" class="tool-input" required>
+                            <input type="text" placeholder="Phone Number" class="tool-input" required>
+                            <select class="tool-input" required>
+                                <option value="">Select Product Category</option>
+                                <option value="tshirts">T-Shirts</option>
+                                <option value="hoodies">Hoodies</option>
+                                <option value="mugs">Mugs</option>
+                                <option value="mixed">Mixed Products</option>
+                            </select>
+                            <input type="number" placeholder="Estimated Quantity" class="tool-input" required>
+                            <button type="submit" class="btn btn-primary" style="align-self: flex-start;">Get
+                                Quote</button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="privacy-policy-page" class="page-section" style="display: none;">
+            <div class="container" style="padding: 4rem 1rem; max-width: 800px; margin: 0 auto;">
+                <h2 style="font-size: 2.5rem; margin-bottom: 2rem; color: #111;">Privacy Policy</h2>
+                <div style="color: #444; line-height: 1.8;">
+                    <p style="margin-bottom: 1rem;">Your privacy is important to us. It is Inkwave Apparel's policy to
+                        respect your privacy regarding any information we may collect from you across our website.</p>
+                    <h4 style="color: #111; margin: 1.5rem 0 0.5rem;">Information we collect</h4>
+                    <p style="margin-bottom: 1rem;">We only ask for personal information when we truly need it to
+                        provide a service to you. We collect it by fair and lawful means, with your knowledge and
+                        consent. This includes name, email address, physical address, and payment details required for
+                        fulfillment.</p>
+                    <h4 style="color: #111; margin: 1.5rem 0 0.5rem;">How we use your information</h4>
+                    <p style="margin-bottom: 1rem;">We use the collected information only to fulfill your orders,
+                        communicate with you regarding your purchases, and improve our services. We do not sell or share
+                        your personal information with third-parties, except when required by law.</p>
+                </div>
+            </div>
         </section>
 
     </main>
@@ -551,27 +926,27 @@
                 <div class="footer-links-group">
                     <h4>Products</h4>
                     <ul>
-                        <li><a href="#">T-Shirts</a></li>
-                        <li><a href="#">Mugs</a></li>
-                        <li><a href="#">Mobile Cases</a></li>
-                        <li><a href="#">Hoodies</a></li>
+                        <li><a href="#tshirts">T-Shirts</a></li>
+                        <li><a href="#mugs">Mugs</a></li>
+                        <li><a href="#mobile-cases">Mobile Cases</a></li>
+                        <li><a href="#hoodies">Hoodies</a></li>
                     </ul>
                 </div>
                 <div class="footer-links-group">
                     <h4>Support</h4>
                     <ul>
-                        <li><a href="#">Contact Us</a></li>
-                        <li><a href="#">FAQs</a></li>
-                        <li><a href="#">Shipping Policy</a></li>
-                        <li><a href="#">Returns</a></li>
+                        <li><a href="#contact-us">Contact Us</a></li>
+                        <li><a href="#faqs">FAQs</a></li>
+                        <li><a href="#shipping-policy">Shipping Policy</a></li>
+                        <li><a href="#returns">Returns</a></li>
                     </ul>
                 </div>
                 <div class="footer-links-group">
                     <h4>Company</h4>
                     <ul>
-                        <li><a href="#">About Us</a></li>
-                        <li><a href="#">Bulk Orders</a></li>
-                        <li><a href="#">Privacy Policy</a></li>
+                        <li><a href="#about-us">About Us</a></li>
+                        <li><a href="#bulk-orders">Bulk Orders</a></li>
+                        <li><a href="#privacy-policy">Privacy Policy</a></li>
                     </ul>
                 </div>
             </div>
@@ -587,6 +962,7 @@
     <!-- App Scripts -->
     <script src="js/app.js"></script>
     <script src="js/customizer.js"></script>
+    <script src="js/mugcustomizer.js"></script>
 </body>
 
 </html>
